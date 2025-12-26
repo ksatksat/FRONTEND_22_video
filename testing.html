@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        textarea{
+            resize: vertical;;
+        }
+        input:focus{
+            outline: none;
+            border-color: red;
+        }
+    </style>
+</head>
+<body>
+    <!--first type to add video to website-->
+    <!--loop is need to make infinite loop to video, you can 
+    omit this, and video will be played only once-->
+    <video controls loop width="1280" height="720">
+        <!--i do not need first slash here that was the reason why it is not worked-->
+        <!--instaed of this: src="/vid/IdleAnim.mp4"-->
+        <!--i used this: src="vid/IdleAnim.mp4"-->
+        <source src="vid/IdleAnim.mp4" type="video/mp4">
+        Your browser doesn't support HTML5 video.
+    </video>
+    <!--second type to add videos-->
+    <video src="vid/soldierWalkAnim.mp4" autoplay loop muted width="1280" height="720"></video>
+    <!--third type to add video through iframe and youtube-->
+    <!--in this case your videos often are unavailable in you site
+    and it tells that you must go to youtube if you want to watch
+    video. to change that you need to exclude ar change this line
+    of code inside iframe: referrerpolicy="strict-origin-when-cross-origin"
+    Change it to: referrerpolicy="no-referrer-when-downgrade"-->
+    <!--музыку нельзя она защищена авторским правом и ютуб не позволяет
+    включать ее в сайт использую iframe-->
+    <!--Copyright Restrictions:
+The video owner may have restricted embedding to only certain websites 
+or disallowed embedding entirely. In such cases, YouTube will display 
+a message like "Watch this video on YouTube" instead of playing it on your site.-->
+    <iframe width="1280" height="720" src="https://www.youtube.com/embed/LXzPkkQirnM?si=vXiJ14CQrkqyLAGR"
+        title="YouTube video player" frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <!--форма ввода данных-->
+    <form action="#">
+        <!--тип почта-->
+        <label>Почтасы:</label>
+        <input type="email" placeholder="email@gmail.com" autocomplete="on" email="email" />
+        <!--тип пароль-->
+        <label>Паролу:</label>
+        <input type="password"/>
+        <!--тип чекбокс или флажок, инпут будет внутри так как чекбокс сам маленький
+        и его неудобно кликать, при такой настройке сам текст становится кликабельным-->
+        <label><input type="checkbox">Мен колдонуу укуктар менен макулмун.</label>
+        <textarea>Жон еле текст бул жакта</textarea>
+        <select>
+            <option>Пункту 1</option>
+            <option>Пункту 2</option>
+        </select>
+        <details>
+            <summary>Детальдар</summary>
+            Бул жакта текст жазылган. Бул текст жон гана мисал учун жазылган. Детальды бул жакта жазса болот.
+        </details>
+    </form>
+</body>
+</html>
